@@ -1,10 +1,6 @@
 {
   "files": [
     {
-      "path": "content/datapacks/amplified-nether.json",
-      "sha1": "fb289f297064abdcec2020cc1326389ff52d52af"
-    },
-    {
       "path": "content/datapacks/angel-islands.json",
       "sha1": "a42df5b80beaceb2a52b3a92939a23d62ee6e2db"
     },
@@ -19,6 +15,10 @@
     {
       "path": "content/mods/alternate-current.json",
       "sha1": "9da02df59ff0c75fa5e0f5b3882703e9b5187c9f"
+    },
+    {
+      "path": "content/mods/amplified-nether.json",
+      "sha1": "7ea18c0ba00fdd2a916e0ba652760e4da1188a97"
     },
     {
       "path": "content/mods/architectury-api.json",
