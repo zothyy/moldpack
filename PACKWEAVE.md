@@ -1,13 +1,13 @@
 # moldpack
 
-**Minecraft 1.21.1 · NeoForge 21.1.265**, 98 mods (1 dependency), 4 resource packs, 2 data packs
+**Minecraft 1.21.1 · NeoForge 21.1.265**, 97 mods (1 dependency), 4 resource packs, 3 data packs
 
 ## Contents
 
 - [(Bee's) Fluffy Carpets and Wool](https://modrinth.com/project/fluffy-carpets) `1.1`
 - [AllTheLeaks (Memory Leak Fix)](https://www.curseforge.com/projects/1091339) `alltheleaks-1.1.16+1.21.1-neoforge.jar`
 - [Alternate Current](https://modrinth.com/project/alternate-current) `neoforge-mc1.21-1.9.0`
-- [Amplified Nether](https://modrinth.com/project/amplified-nether) `1.2.16`
+- [Amplified Nether](https://modrinth.com/project/amplified-nether) `1.2.15`
 - [Angel Islands](https://modrinth.com/project/angel-islands) `2.0.3`
 - [Async Logger](https://modrinth.com/project/asynclogger) `2.2.3+1.21.1-neoforge`
 - [AsyncParticles](https://modrinth.com/project/asyncparticles) `21.1.4.14`
