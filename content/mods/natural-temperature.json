@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "QZt2fevq",
       "slug": "natural-temperature",
-      "versionId": "8VhkEMUe",
-      "versionNumber": "1.2.3.1",
-      "filename": "naturaltemperature-1.2.3.1-NEOFORGE-MC-1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/QZt2fevq/versions/8VhkEMUe/naturaltemperature-1.2.3.1-NEOFORGE-MC-1.21.1.jar",
-      "sha1": "c9d7a1458d478f2585eb9ccdc276a7ce44c03f70",
-      "sha512": "5684998bef0018d9ae55d3339e6d60e68c3b1f9f877c9a19b091b6fd4162fab57ec55caefe0cafc9153d3fa3dd61870dd014482924b33671f399b1e227b9ef94",
-      "fileSize": 103335
+      "versionId": "rUGFoz5V",
+      "versionNumber": "1.2.6",
+      "filename": "naturaltemperature-1.2.6-NEOFORGE-MC-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/QZt2fevq/versions/rUGFoz5V/naturaltemperature-1.2.6-NEOFORGE-MC-1.21.1.jar",
+      "sha1": "f5292f8ae17ea8a4f44b16680b3a7b6c0276b9f5",
+      "sha512": "bce1d9a842576ed76e1303a2e852688e7358903a38d34e73c899492c2a0328b12c8903462f0e9507e471b81f04b1cc09de067900aa24765fa7809977245084c2",
+      "fileSize": 116824
     }
   },
   "dependents": [],

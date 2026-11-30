@@ -94,7 +94,7 @@
 	#Breaking leaves sometimes drops a stick. Takes effect after /reload.
 	leafSticks = true
 	#Two flint craft a single-use Fire Striker. Takes effect after /reload.
-	fireStriker = false
+	fireStriker = true
 	#Deposit ores generate underground, and geodes turn up in dungeon and Nether chests. Worldgen changes need a world restart and only affect new chunks.
 	deposits = false
 	#Wormy dirt generates underground. Needs a world restart and only affects new chunks.
@@ -130,7 +130,7 @@
 	#Arrows stuck in players and mobs can be pulled back out: your own by clicking them on your player model in the inventory, and a tamed animal's by looking at one and right-clicking. Pulls from the head are riskiest; a failed pull breaks the arrow and deals a little damage. Arrows that can be picked up stay in until pulled and drop when the mob dies. Mobs show stuck arrows with Entity Pin Cushions.
 	stuckArrows = false
 	#Potions and water bottles used in a crafting or mixing recipe leave their empty Glass Bottle behind.
-	bottleCraftingRemainder = false
+	bottleCraftingRemainder = true
 	#Cats that spawn naturally stay in the world like other animals instead of despawning when nobody is near.
 	persistentWildCats = true
 

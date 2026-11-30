@@ -58,7 +58,7 @@
 	#Restore classic style loading/progress screen when loading worlds, saving worlds, or changing dimensions.
 	oldProgressScreen = false
 	#Replace the vanilla Options screen with Spiced Cider's single settings screen (sidebar pages, curated options). Keybinds the screen hides are unbound.
-	customOptionsScreen = true
+	customOptionsScreen = false
 	#Removes the rename text field from the anvil screen.
 	anvilHideNameField = false
 	#While sleeping, the chat box is replaced by gameplay tips.
